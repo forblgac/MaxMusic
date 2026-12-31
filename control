@@ -1,0 +1,12 @@
+Package: com.mark02-2012.maxmusic
+Name: MaxMusic
+Version: 1.5
+Architecture: iphoneos-arm
+Description: MaxMusic customization and offline downloads for YouTube Music
+Maintainer: Mark02-2012
+Author: Mark02-2012, based on YTMusicUltimate by dayanch96 & ginsu
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Homepage: https://github.com/Mark02-2012/MaxMusic
+Icon: https://raw.githubusercontent.com/Mark02-2012/MaxMusic/beta/Resources/icon.png
+SileoDepiction: https://raw.githubusercontent.com/Mark02-2012/MaxMusic/beta/Resources/depiction.json

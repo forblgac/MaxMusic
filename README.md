@@ -1,0 +1,131 @@
+<h1 p align="center">MaxMusic</h1>
+   
+<p align="center">
+<td><img src="Resources/IMG_5914.png" width=500
+
+
+<p align="center">
+<img src=https://user-images.githubusercontent.com/38832025/235781207-6d1ad44e-0c32-4aec-9c75-cb928ca8a0d3.png?raw=true) />
+</p>
+
+<p align="center">
+The best fork of <a href="https://github.com/dayanch96/YTMusicUltimate">YTMusicUltimate</a> that adds more features and customizzations for the YouTube Music app on iOS.
+
+<h2 p align="center">Disclaimer</h2>
+<p align="center">
+   This project is an independent developer modification and is not affiliated with, authorized, maintained, sponsored, or endorsed by Google LLC or YouTube Music. All product and company names are trademarks of their respective holders.
+
+<h2 p align="center">More info</h2>
+<p align="center">
+   <strong>The updates will be released</strong> every new YTMusic/YTMusicUltimate version (estimated time for updates: 3-24 hours; VARIABLE), <strong>on my Telegram Channel 👉<a href="https://t.me/Mark02workshop_official">LINK TO JOIN</a>👈</strong>
+
+<p align="center">
+   <a href="#so-what-is-maxmusic">More info about MaxMusic</a>
+
+## Bug reporting
+**In the mod may be some issues, so please report any issue in the [Issues](https://github.com/Mark02-2012/MaxMusic/issues) section.**
+
+
+## Download Links
+
+* **Jailbreak:**
+Download the ready deb file from my [Telegram channel](https://t.me/Mark02workshop_official) or create it by yourself with GitHub Actions, with the Generate Deb File workflow, keep reading for istructions:
+
+* **Sideloading:**
+You can find pre-built IPAs in my [Telegram channel](https://t.me/Mark02workshop_official), but can also build one yourself, keep reading:
+
+## How to build a MaxMusic IPA by yourself using Github actions
+
+>[!NOTE]
+>If this is your first time here, start from step 1.
+>
+>If you already forked my repository and built an IPA before, skip steps 1 and 2. Instead, click on the "Sync fork" button to get the latest version of the tweaks and continue through step 3.
+
+1. [Fork this repository](https://github.com/Mark02-2012/MaxMusic/fork) using this link or the fork button on the top right.
+2. On your forked repository, go to Repository Settings > Actions, enable Read and Write permissions.
+3. Go to the Actions tab on your forked repo, click on "Build and Release MaxMusic" located on the left side. Click "Run workflow" button located on the right side.
+4. Find a decrypted YTMusic .ipa file (read [this](#how-to-find-decrypted-youtube-music-ipas) if you don't know where to find one) and upload it to a file provider (filebin.net, Dropbox or catbox.moe is recommended; IF YOU USED DROPBOX, YOU HAVE TO CHANGE THE FINAL PART OF THE LINK FROM dl=0 TO dl=1). Paste the url to the necessary field, select the extra tweaks you want and click "Run workflow".
+5. Wait for the build to finish. You can download the tweaked IPA from the releases section of your forked repo. (If you can't find the releases section, go to your forked repo and add /releases to the url. i.e github.com/user/YTMUltimatePLUS/releases)
+
+## How to find decrypted YouTube Music IPAs
+
+**If you have Telegram:**
+1. Open Telegram
+2. Search for "Eevee IPA Decrypter bot"
+3. Start the bot and send him the link for YouTube Music on App Store
+4. He will send you the latest YouTube Music decrypted IPA
+
+**If you don't have Telegram/want another version of YouTube Music:**
+> [!NOTE]
+> For this make sure to disable all adblocks you have (NextDNS, ADGuard, Brave Shields, uBlock Origin etc.)
+
+1. Open your browser and search "Decrypt Day"
+2. Click the first link (It should be like decrypt . day the link, without spaces of course)
+3. On the search bar, type "YouTube Music", click on "Search" and YouTube Music
+4. Scroll down and click on "Download for free" to download the latest available version immediately, click on "Previous versions" instead to download older versions
+
+## IPA building troubleshooting (I can't build the IPA/Github action fails/I can't find the releases section etc.)
+
+99.9% of the time, the culprit is the IPA URL you provided. You HAVE TO provide a decryped IPA. It cannot be any other extension, it has to be a **.ipa** file. Find a decrypted YTMusic IPA (refer to [this](#how-to-find-decrypted-youtube-music-ipas)), upload it to filebin.net, Dropbox or catbox.moe (IF YOU USED DROPBOX, YOU HAVE TO CHANGE THE FINAL PART OF THE LINK FROM dl=0 TO dl=1), give the direct link to the GitHub action. If you find a working ipa and upload it properly, everything will start working perfectly, pinky promise.
+
+If the github action works and you cannot find where you can download the result, you need to add /releases to the url of your forked repository. It'll probably look like this: https://github.com/YOURUSERNAME/YTMUltimatePLUS/releases, don't forget to replace the YOURUSERNAME part with your username on GitHub. It may seem invisible but if the github action is successful, IPA will be there as a draft relelase.
+
+## So.. What is MaxMusic
+MaxMusic is simply a fork of the original [YTMusicUltimate](https://github.com/Dayanch96/YTMusicUltimate) by [Dayanch96](https://github.com/Dayanch96), but with more features and a really cool UI.
+
+## MaxMusic versions changelog
+ * **1.0 (May 29 2026)**:
+  <p>First release, added Return-YouTube-Music-Dislikes, YTMABConfig, YouMusicPiP and VolumeBoostYT</p>
+  
+ * **1.1 (September 1 2026)**:
+   <p>Changed name from YTMUltimate+ to MaxMusic</p>
+
+  * **1.2 (October 9 2026)**:
+   <p>Custom YTMusicUltimate tweak:
+      
+       - Added new custom download tab design, offline playlists and custom offline player for downloaded songs (all with Liquid Glass; credits to @Ilhamaji)
+       - New trash bin button to delete songs in download tab
+       - Working downloads in newer versions of YT Music
+       - New feature "Download All Playlist Tracks" but still not working, will fix in 1.3 (still not fixed in 1.3 :( )</p>
+       
+  * **1.3 (November 9 2026)**:
+  <p>• Created by myself and added a new fork of Return-YouTube-Music-Dislikes, named Return YTMusic Dislikes MaxMusic, that offers a new feature "Auto Skip Disliked Songs". You can find its settings in YouTube Music > Account
+
+• Added a new tweak for the Last.fm Scrubbler feature, link here (REQUIRES LOGGING IN/CREATING A PERSONAL ACCOUNT TO USE THE APP)
+
+• Removed YouMusicPiP from my pre-compiled IPAs, but you can still integrate it by yourself with GitHub Actions</p>
+
+  * **1.4 (December 21 2026)**:
+  <p>• MaxMusic is now a literal fork of YTMusicUltimate, featuring a redesigned UI, optional Liquid Glass, additional functions, and other integrated tweaks
+
+• Added support for iOS 15 and 16 (IPA "MaxMusic_1.4_8.21.3")
+
+• Fixed playlist downloads
+
+• Removed last.fm (http://last.fm/), as it no longer works due to the requirement of a Premium version subscription
+
+• Provided the .deb file for jailbreak users as well</p>
+
+  * **1.5 (December 27 2026)**:
+  <p>• Added audio effects, allowing you to change the speed, bass, and reverb of songs. The button to access these settings is available in the player, miniplayer, and offline player. Selected effects are remembered across all areas, even after restarting the app
+
+• Added audio-only mode and SponsorBlock for podcasts
+
+• Added the ability to import phone audio files from the download section
+
+• Added a menu to choose the download location for songs (MaxMusic, Files, or Share)
+
+• Added Liquid Glass to the miniplayer
+
+• Fixed all types of crashes
+
+• Fixed the tab bar becoming extra large
+
+• Fixed overlapping buttons and text in the download section
+
+• Fixed a visual bug in MaxMusic settings</p>
+
+## Contributors
+- [itzzace](https://github.com/itzzace): part of the code (the liquid glass) is adapted from [YTMACE](https://github.com/itzzace/ytmace), MIT License, see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)
+- [coolgamer1234007](https://github.com/coolgamer1234007): Tester
+- will add other contributors soon
