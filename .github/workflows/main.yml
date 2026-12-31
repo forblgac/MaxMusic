@@ -56,7 +56,7 @@ jobs:
           fi
 
       - name: Install Dependencies
-        run: brew install make ldid dpkg
+        run: brew install make ldid
 
       - name: Set PATH environment variables
         run: |
@@ -133,7 +133,7 @@ jobs:
 
       - name: Get MaxMusic Version
         run: |
-          MAXMUSIC_VERSION=$(dpkg-deb -f maxmusic.deb Version)
+          MAXMUSIC_VERSION=$(awk '/^Version:/{print $2}' main/control)
 
           echo "MAXMUSIC_VERSION=$MAXMUSIC_VERSION" >> $GITHUB_ENV
           echo "MaxMusic version: $MAXMUSIC_VERSION"
